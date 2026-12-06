@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>Yaso Boutique | ملابس وشنط وميكب وإكسسوارات - توصيل لكل مصر</title>
 <meta name="description" content="Yaso Boutique: كل تفاصيل الأناقة والموضة في مكان واحد. ملابس وشنط وميكب وإكسسوارات مع توصيل لجميع المحافظات والدفع عند الاستلام.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,13 +64,25 @@ footer a,footer p{display:block;font-size:15px;line-height:2.1}
  .bar{display:flex}
  footer{padding-bottom:120px}
 }
+
+/* === unofficial preview labelling (added) === */
+:root{--pv-h:64px}
+.pv-banner{position:fixed;top:0;inset-inline:0;z-index:300;background:#111;color:#fff;border-bottom:3px solid #ffcc00;padding:10px 16px;text-align:center;font-family:Cairo,sans-serif;line-height:1.55;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.pv-banner .pv-t{display:block;font-weight:800;font-size:14px}
+.pv-banner .pv-s{display:block;font-weight:600;font-size:12px;color:#ffcc00;margin-top:2px}
+body{padding-top:var(--pv-h)}
+header{top:var(--pv-h)!important}
+.pv-off{cursor:not-allowed!important}
+.pv-foot{background:#000;color:#fff;border:1px solid #ffcc00;border-radius:12px;padding:12px 16px;font-weight:700;font-size:14.5px;margin-bottom:24px;text-align:center}
+.pv-foot span{display:block;font-weight:600;font-size:12.5px;color:#ffcc00;margin-top:4px}
 </style>
 </head>
 <body>
+<div class="pv-banner" id="pvBanner" role="note"><span class="pv-t">صفحة تجريبية غير رسمية أعدّها مطور مستقل للعرض فقط — لا يوجد أي حجز أو تواصل حقيقي.</span><span class="pv-s">كل الأزرار والروابط معطّلة في هذه النسخة.</span></div>
 <header><div class="w hd">
 <div class="logo">Yaso <span>Boutique</span></div>
 <nav><a href="#cats">التشكيلات</a><a href="#cod">الدفع عند الاستلام</a><a href="#contact">التواصل</a></nav>
-<a class="bt" href="https://wa.me/201039566036?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20Yaso%20Boutique">اطلبي دلوقتي</a>
+<a class="bt pv-off" title="نسخة تجريبية غير رسمية: الزر معطّل ولا يرسل أي حجز أو رسالة" aria-disabled="true" data-preview-link="https://wa.me/201039566036?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20Yaso%20Boutique">اطلبي دلوقتي</a>
 </div></header>
 
 <div class="hero"><div class="w">
@@ -77,7 +90,7 @@ footer a,footer p{display:block;font-size:15px;line-height:2.1}
 <h1>كل تفاصيل الأناقة والموضة في مكان واحد</h1>
 <p class="lead">Yaso Boutique بيجمعلك أحدث صيحات الموضة: ملابس وشنط وميكب وإكسسوارات، والتوصيل لباب البيت في أي محافظة، والدفع عند الاستلام.</p>
 <div class="cta">
-<a class="bt" href="https://wa.me/201039566036?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20Yaso%20Boutique">اطلبي على واتساب</a>
+<a class="bt pv-off" title="نسخة تجريبية غير رسمية: الزر معطّل ولا يرسل أي حجز أو رسالة" aria-disabled="true" data-preview-link="https://wa.me/201039566036?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20Yaso%20Boutique">اطلبي على واتساب</a>
 <a class="bt ghost" href="#cats">شوفي التشكيلات</a>
 </div>
 </div></div>
@@ -104,14 +117,31 @@ footer a,footer p{display:block;font-size:15px;line-height:2.1}
 <div class="band"><div class="w">
 <h2>جاهزة تتسوقي؟</h2>
 <p>ابعتيلنا على واتساب دلوقتي وهنرد عليكي بكل التفاصيل والأسعار.</p>
-<a class="bt wa" href="https://wa.me/201039566036?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20Yaso%20Boutique">كلمينا على واتساب</a>
+<a class="bt wa pv-off" title="نسخة تجريبية غير رسمية: الزر معطّل ولا يرسل أي حجز أو رسالة" aria-disabled="true" data-preview-link="https://wa.me/201039566036?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20Yaso%20Boutique">كلمينا على واتساب</a>
 </div></div>
 
-<footer id="contact"><div class="w fg">
+<footer id="contact">
+<div class="w pv-foot">صفحة تجريبية غير رسمية أعدّها مطور مستقل للعرض فقط — لا يوجد أي حجز أو تواصل حقيقي.<span>كل الأزرار والروابط معطّلة في هذه النسخة.</span></div><div class="w fg">
 <div><h4>Yaso Boutique</h4><p>كل تفاصيل الأناقة والموضة في مكان واحد. شحن لجميع محافظات مصر والدفع عند الاستلام.</p></div>
 <div><h4>روابط</h4><a href="#cats">التشكيلات</a><a href="#cod">إزاي تطلبي؟</a></div>
-<div><h4>تواصلي معنا</h4><a href="https://wa.me/201039566036" dir="ltr" style="text-align:right">0103 956 6036</a><a href="https://www.instagram.com/yasoboutique">Instagram: @yasoboutique</a><p>أونلاين فقط - القاهرة، مصر</p></div>
+<div><h4>تواصلي معنا</h4><a dir="ltr" style="text-align:right" class="pv-off" title="نسخة تجريبية غير رسمية: الزر معطّل ولا يرسل أي حجز أو رسالة" aria-disabled="true" data-preview-link="https://wa.me/201039566036">0103 956 6036</a><a class="pv-off" title="نسخة تجريبية غير رسمية: الزر معطّل ولا يرسل أي حجز أو رسالة" aria-disabled="true" data-preview-link="https://www.instagram.com/yasoboutique">Instagram: @yasoboutique</a><p>أونلاين فقط - القاهرة، مصر</p></div>
 </div></footer>
 
-<div class="bar"><a class="a" href="https://wa.me/201039566036">واتساب</a><a class="b" href="https://www.instagram.com/yasoboutique">انستجرام</a></div>
+<div class="bar"><a class="a pv-off" title="نسخة تجريبية غير رسمية: الزر معطّل ولا يرسل أي حجز أو رسالة" aria-disabled="true" data-preview-link="https://wa.me/201039566036">واتساب</a><a class="b pv-off" title="نسخة تجريبية غير رسمية: الزر معطّل ولا يرسل أي حجز أو رسالة" aria-disabled="true" data-preview-link="https://www.instagram.com/yasoboutique">انستجرام</a></div>
+
+<script>
+(function(){
+  var b=document.getElementById('pvBanner');
+  function sync(){ if(b){ document.documentElement.style.setProperty('--pv-h', b.offsetHeight+'px'); } }
+  sync(); window.addEventListener('resize',sync); window.addEventListener('load',sync);
+  document.addEventListener('submit',function(e){ e.preventDefault(); e.stopPropagation(); return false; },true);
+  document.addEventListener('click',function(e){
+    var a=e.target.closest?e.target.closest('a'):null;
+    if(!a) return;
+    var h=a.getAttribute('href')||'';
+    if(h.charAt(0)==='#') return;
+    e.preventDefault(); e.stopPropagation(); return false;
+  },true);
+})();
+</script>
 </body></html>

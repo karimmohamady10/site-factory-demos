@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>عيادة د. رشا الطنطاوي | تخسيس وتغذية علاجية — مدينة نصر، القاهرة</title>
 <meta name="description" content="عيادة د. رشا الطنطاوي للتخسيس والتغذية العلاجية في مدينة نصر، القاهرة: خطط علاجية مخصصة وتفتيت دهون بدون جراحة واستشارات أونلاين.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -75,13 +76,25 @@ footer a,footer p{display:block;font-size:15px;line-height:2.1}
  .bar{display:flex}
  footer{padding-bottom:120px}
 }
+
+/* === unofficial preview labelling (added) === */
+:root{--pv-h:64px}
+.pv-banner{position:fixed;top:0;inset-inline:0;z-index:300;background:#111;color:#fff;border-bottom:3px solid #ffcc00;padding:10px 16px;text-align:center;font-family:Cairo,sans-serif;line-height:1.55;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.pv-banner .pv-t{display:block;font-weight:800;font-size:14px}
+.pv-banner .pv-s{display:block;font-weight:600;font-size:12px;color:#ffcc00;margin-top:2px}
+body{padding-top:var(--pv-h)}
+header{top:var(--pv-h)!important}
+.pv-off{cursor:not-allowed!important}
+.pv-foot{background:#000;color:#fff;border:1px solid #ffcc00;border-radius:12px;padding:12px 16px;font-weight:700;font-size:14.5px;margin-bottom:24px;text-align:center}
+.pv-foot span{display:block;font-weight:600;font-size:12.5px;color:#ffcc00;margin-top:4px}
 </style>
 </head>
 <body>
+<div class="pv-banner" id="pvBanner" role="note"><span class="pv-t">صفحة تجريبية غير رسمية أعدّها مطور مستقل للعرض فقط — لا يوجد أي حجز أو تواصل حقيقي.</span><span class="pv-s">كل الأزرار والروابط معطّلة في هذه النسخة.</span></div>
 <header><div class="w hd">
 <div class="logo">عيادة د. رشا الطنطاوي</div>
 <nav><a href="#services">خدماتنا</a><a href="#about">عن العيادة</a><a href="#contact">التواصل</a></nav>
-<a class="bt" href="mailto:rosha.spring@gmail.com">احجزي استشارتك</a>
+<a class="bt pv-off" title="نسخة تجريبية غير رسمية: الزر معطّل ولا يرسل أي حجز أو رسالة" aria-disabled="true" data-preview-link="mailto:rosha.spring@gmail.com">احجزي استشارتك</a>
 </div></header>
 
 <div class="hero"><div class="w">
@@ -89,7 +102,7 @@ footer a,footer p{display:block;font-size:15px;line-height:2.1}
 <span class="tag">تخسيس وتغذية علاجية — مدينة نصر، القاهرة</span>
 <h1>رحلتك للوزن المثالي بتبدأ بخطة صح</h1>
 <p class="lead">د. رشا الطنطاوي، أخصائي التخسيس والتغذية العلاجية: خطة مناسبة، متابعة مستمرة، والتزام خطوة بخطوة لحد ما توصلي لهدفك.</p>
-<div class="cta"><a class="bt" href="mailto:rosha.spring@gmail.com">احجزي استشارتك</a></div>
+<div class="cta"><a class="bt pv-off" title="نسخة تجريبية غير رسمية: الزر معطّل ولا يرسل أي حجز أو رسالة" aria-disabled="true" data-preview-link="mailto:rosha.spring@gmail.com">احجزي استشارتك</a></div>
 </div>
 <div class="card-hero">
 <h3>معلومات العيادة</h3>
@@ -116,14 +129,31 @@ footer a,footer p{display:block;font-size:15px;line-height:2.1}
 <div class="band"><div class="w">
 <h2>ابدئي خطتك النهاردة</h2>
 <p>ابعتيلنا على الإيميل وهنرد عليكي بترتيب أول معاد يناسبك.</p>
-<a class="bt" href="mailto:rosha.spring@gmail.com">احجزي استشارتك</a>
+<a class="bt pv-off" title="نسخة تجريبية غير رسمية: الزر معطّل ولا يرسل أي حجز أو رسالة" aria-disabled="true" data-preview-link="mailto:rosha.spring@gmail.com">احجزي استشارتك</a>
 </div></div>
 
-<footer id="contact"><div class="w fg">
+<footer id="contact">
+<div class="w pv-foot">صفحة تجريبية غير رسمية أعدّها مطور مستقل للعرض فقط — لا يوجد أي حجز أو تواصل حقيقي.<span>كل الأزرار والروابط معطّلة في هذه النسخة.</span></div><div class="w fg">
 <div><h4>عيادة د. رشا الطنطاوي</h4><p>عيادة د. رشا الطنطاوي للتخسيس والتغذية العلاجية في مدينة نصر، القاهرة: خطط علاجية مخصصة وتفتيت دهون بدون جراحة واستشارات أونلاين.</p></div>
 <div><h4>روابط</h4><a href="#services">خدماتنا</a><a href="#about">عن العيادة</a></div>
-<div><h4>تواصل معنا</h4><p>عيادات الترا كير: 8 شارع حسن المأمون، أمام مستشفى بدايات، الدور الأول، مدينة نصر، القاهرة</p><a href="mailto:rosha.spring@gmail.com">rosha.spring@gmail.com</a></div>
+<div><h4>تواصل معنا</h4><p>عيادات الترا كير: 8 شارع حسن المأمون، أمام مستشفى بدايات، الدور الأول، مدينة نصر، القاهرة</p><a class="pv-off" title="نسخة تجريبية غير رسمية: الزر معطّل ولا يرسل أي حجز أو رسالة" aria-disabled="true" data-preview-link="mailto:rosha.spring@gmail.com">rosha.spring@gmail.com</a></div>
 </div></footer>
 
-<div class="bar"><a class="b" href="mailto:rosha.spring@gmail.com">إيميل</a></div>
+<div class="bar"><a class="b pv-off" title="نسخة تجريبية غير رسمية: الزر معطّل ولا يرسل أي حجز أو رسالة" aria-disabled="true" data-preview-link="mailto:rosha.spring@gmail.com">إيميل</a></div>
+
+<script>
+(function(){
+  var b=document.getElementById('pvBanner');
+  function sync(){ if(b){ document.documentElement.style.setProperty('--pv-h', b.offsetHeight+'px'); } }
+  sync(); window.addEventListener('resize',sync); window.addEventListener('load',sync);
+  document.addEventListener('submit',function(e){ e.preventDefault(); e.stopPropagation(); return false; },true);
+  document.addEventListener('click',function(e){
+    var a=e.target.closest?e.target.closest('a'):null;
+    if(!a) return;
+    var h=a.getAttribute('href')||'';
+    if(h.charAt(0)==='#') return;
+    e.preventDefault(); e.stopPropagation(); return false;
+  },true);
+})();
+</script>
 </body></html>
